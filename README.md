@@ -62,12 +62,6 @@
 
 <p align="center"><sub>Mientras lees, el dino no se rinde. Nunca pierde.</sub></p>
 
-### 😄 Chiste de programadores (cambia cada vez que recargas)
-
-<p align="center">
-  <img alt="Chiste aleatorio de programación" src="https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder">
-</p>
-
 ### 💡 Frase para el día
 
 <p align="center">
