@@ -54,20 +54,24 @@
 
 ---
 
-## 📊 Mi actividad en GitHub
+## 🎮 Zona de juegos
 
 <p align="center">
-  <img alt="Resumen del perfil" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=WopCode&theme=tokyonight" width="49%">
-  <img alt="Estadísticas" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=WopCode&theme=tokyonight" width="49%">
+  <img src="assets/dino-game.svg" alt="Un dinosaurio que corre y salta cactus" width="100%">
 </p>
 
-<p align="center">
-  <img alt="Lenguajes por repositorio" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=WopCode&theme=tokyonight" width="49%">
-  <img alt="Lenguajes por commits" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=WopCode&theme=tokyonight" width="49%">
-</p>
+<p align="center"><sub>Mientras lees, el dino no se rinde. Nunca pierde.</sub></p>
+
+### 😄 Chiste de programadores (cambia cada vez que recargas)
 
 <p align="center">
-  <img alt="Contribuciones del último año" src="https://ghchart.rshah.org/22D3EE/WopCode" width="100%">
+  <img alt="Chiste aleatorio de programación" src="https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder">
+</p>
+
+### 💡 Frase para el día
+
+<p align="center">
+  <img alt="Frase aleatoria" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight">
 </p>
 
 ---
