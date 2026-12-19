@@ -2,76 +2,41 @@
   <img src="assets/banner.svg" alt="Eddy Arguedas Moya · Software Developer" width="100%">
 </p>
 
-<h2 align="center">Hola, soy Eddy 👋</h2>
-
 <p align="center">
-  <strong>Desarrollador de software</strong><br>
-  <em>El código no miente, los comentarios a veces sí.</em>
+  <a href="https://wopcode.com/"><img alt="Portafolio" src="https://img.shields.io/badge/Portafolio-wopcode.com-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://github.com/WopCode?tab=repositories"><img alt="Repositorios" src="https://img.shields.io/badge/Repositorios-GitHub-24292F?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/WopCode">
-    <img alt="Frases escribiéndose" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3200&pause=1200&color=22D3EE&center=true&vCenter=true&width=640&height=40&lines=Construyo+apps+m%C3%B3viles+y+sistemas+web;Kotlin+%C2%B7+Go+%C2%B7+React+%C2%B7+Python;Tambi%C3%A9n+juego+con+electr%C3%B3nica+e+IoT;C%C3%B3digo+limpio+y+proyectos+que+se+usan">
-  </a>
-</p>
+## Sobre mí
+
+Desarrollador de software. Construyo aplicaciones móviles, sistemas web con su API y su base de
+datos, y proyectos de IoT con Raspberry Pi. Me importa el código claro, probado y que se use de verdad.
 
 <p align="center">
-  <a href="https://wopcode.com/">Portafolio</a> ·
-  <a href="https://github.com/WopCode?tab=repositories">Repositorios</a>
+  <img src="assets/terminal.svg" alt="Resumen en formato terminal" width="100%">
 </p>
 
-<p align="center">
-  <a href="https://github.com/WopCode?tab=followers"><img alt="Seguidores" src="https://img.shields.io/github/followers/WopCode?label=Seguidores&style=flat-square&color=6366F1"></a>
-</p>
+## Stack
 
-<p align="center">
-  <img src="assets/terminal.svg" alt="Terminal: whoami, rol, stack y últimos proyectos" width="100%">
-</p>
+| Área | Tecnologías |
+|---|---|
+| **Móvil** | <img src="https://skillicons.dev/icons?i=kotlin,androidstudio" alt="Kotlin, Android Studio" height="36"> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=go,py,flask,nodejs" alt="Go, Python, Flask, Node.js" height="36"> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,js" alt="React, Next.js, Tailwind, Vite, JavaScript" height="36"> |
+| **Datos** | <img src="https://skillicons.dev/icons?i=postgres,mysql" alt="PostgreSQL, MySQL" height="36"> |
+| **Infraestructura** | <img src="https://skillicons.dev/icons?i=docker,git,linux" alt="Docker, Git, Linux" height="36"> |
+| **IoT** | <img src="https://skillicons.dev/icons?i=raspberrypi,py" alt="Raspberry Pi, Python" height="36"> |
 
----
+## Proyectos destacados
 
-## 🧰 Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,go,py,js,react,nextjs,tailwind,flask,postgres,mysql,docker,raspberrypi,git,linux&perline=7" alt="Tecnologías">
-</p>
-
-<p align="center"><sub>También: Android · Compose · Vite · Leaflet · MQTT · GPIO</sub></p>
-
----
-
-## 🚀 Proyectos
-
-| Proyecto | Qué es | Stack |
+| Proyecto | Descripción | Stack |
 |---|---|---|
-| 📱 [**Turno**](https://github.com/WopCode/TurnoApp) · [código](https://github.com/WopCode/turno-app) | App Android en español para anotar trabajos, cobros y abonos, y ver cuánto ganaste y quién te debe. Funciona primero en el teléfono, con copia opcional en Google Drive. [Descargar APK](https://github.com/WopCode/TurnoApp/releases/latest) | Android · Kotlin · Compose |
-| 🍦 [**Dino Suite**](https://github.com/WopCode/dino-suite) | Sistema para heladerías: caja, ventas, inventario y logística entre sedes. [Ver en vivo](https://dinosuite.wopcode.com/) | Go · PostgreSQL · React · Docker |
-| ☁️ [**Nubi**](https://github.com/WopCode/Nubi) | El clima de tu ciudad: clima actual y pronóstico de 7 días. | Next.js · Tailwind |
-| 🗺️ [**GeoBolivia**](https://github.com/WopCode/GeoBolivia) | Geoportal con mapa interactivo y galería de imágenes por lugar. | Flask · MySQL · Docker |
-| 🔌 [**IoT Lab**](https://github.com/WopCode/IoT-Lab) | Proyectos de IoT con Raspberry Pi: sensores, actuadores y MQTT. | Python |
+| [**Turno**](https://github.com/WopCode/TurnoApp) · [código](https://github.com/WopCode/turno-app) | App Android en español para llevar trabajos, cobros y abonos. Funciona primero en el teléfono, con copia opcional en Google Drive. [Descargar APK](https://github.com/WopCode/TurnoApp/releases/latest) | Kotlin · Compose |
+| [**Dino Suite**](https://github.com/WopCode/dino-suite) | Sistema de gestión para heladerías: caja, ventas, inventario y logística entre sedes. [Ver en vivo](https://dinosuite.wopcode.com/) | Go · PostgreSQL · React · Docker |
+| [**Nubi**](https://github.com/WopCode/Nubi) | Clima actual y pronóstico de 7 días de cualquier ciudad. | Next.js · Tailwind |
+| [**GeoBolivia**](https://github.com/WopCode/GeoBolivia) | Geoportal con mapa interactivo y galería de imágenes por lugar. | Flask · MySQL · Docker |
+| [**IoT Lab**](https://github.com/WopCode/IoT-Lab) | Colección de proyectos de IoT con Raspberry Pi: sensores, actuadores y MQTT. | Python |
 
----
+## Contacto
 
-## 🎮 Zona de juegos
-
-<p align="center">
-  <img src="assets/dino-game.svg" alt="Un dinosaurio que corre y salta cactus" width="100%">
-</p>
-
-<p align="center"><sub>Mientras lees, el dino no se rinde. Nunca pierde.</sub></p>
-
-### 💡 Frase para el día
-
-<p align="center">
-  <img alt="Frase aleatoria" src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight">
-</p>
-
----
-
-<p align="center">
-  <img alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,100:6366F1&height=100&section=footer" width="100%">
-</p>
-
-<p align="center">
-  <sub>¿Una idea o un error en alguno de mis proyectos? Abre un issue en el repo que corresponda.</sub>
-</p>
+[wopcode.com](https://wopcode.com/) · [GitHub](https://github.com/WopCode)
