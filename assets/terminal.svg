@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="490" viewBox="0 0 900 490" role="img" aria-label="Terminal con una presentación de Eddy">
+<defs><clipPath id="c1"><rect x="76" y="74" height="24" style="animation:t1 16.0s steps(6,end) infinite"/></clipPath><clipPath id="c2"><rect x="76" y="136" height="24" style="animation:t2 16.0s steps(11,end) infinite"/></clipPath><clipPath id="c3"><rect x="76" y="198" height="24" style="animation:t3 16.0s steps(9,end) infinite"/></clipPath><clipPath id="c4"><rect x="76" y="260" height="24" style="animation:t4 16.0s steps(20,end) infinite"/></clipPath><clipPath id="c5"><rect x="76" y="374" height="24" style="animation:t5 16.0s steps(10,end) infinite"/></clipPath></defs>
+<style>
+.m{font-family:'Cascadia Code','Consolas','Courier New',monospace;font-size:16px}
+.blink{animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+@keyframes p1{0%,3.75%{opacity:0}3.81%,94%{opacity:1}100%{opacity:0}}
+@keyframes t1{0%,3.75%{width:0}6.38%,94%{width:61px}100%{width:0}}
+@keyframes o1{0%,7.94%{opacity:0}9.81%,94%{opacity:1}100%{opacity:0}}
+@keyframes p2{0%,11.38%{opacity:0}11.44%,94%{opacity:1}100%{opacity:0}}
+@keyframes t2{0%,11.38%{width:0}16.19%,94%{width:109px}100%{width:0}}
+@keyframes o2{0%,17.75%{opacity:0}19.62%,94%{opacity:1}100%{opacity:0}}
+@keyframes p3{0%,21.19%{opacity:0}21.25%,94%{opacity:1}100%{opacity:0}}
+@keyframes t3{0%,21.19%{width:0}25.12%,94%{width:90px}100%{width:0}}
+@keyframes o3{0%,26.69%{opacity:0}28.56%,94%{opacity:1}100%{opacity:0}}
+@keyframes p4{0%,30.12%{opacity:0}30.19%,94%{opacity:1}100%{opacity:0}}
+@keyframes t4{0%,30.12%{width:0}38.88%,94%{width:196px}100%{width:0}}
+@keyframes l4_0{0%,40.44%{opacity:0}42.00%,94%{opacity:1}100%{opacity:0}}
+@keyframes l4_1{0%,42.62%{opacity:0}44.19%,94%{opacity:1}100%{opacity:0}}
+@keyframes l4_2{0%,44.81%{opacity:0}46.37%,94%{opacity:1}100%{opacity:0}}
+@keyframes p5{0%,48.25%{opacity:0}48.31%,94%{opacity:1}100%{opacity:0}}
+@keyframes t5{0%,48.25%{width:0}52.62%,94%{width:100px}100%{width:0}}
+@keyframes o5{0%,54.19%{opacity:0}56.06%,94%{opacity:1}100%{opacity:0}}
+@keyframes cur{0%,57.62%{opacity:0}57.69%,94%{opacity:1}100%{opacity:0}}
+</style>
+<rect width="900" height="490" rx="12" fill="#0B1220"/>
+<rect x="0.5" y="0.5" width="899" height="489" rx="12" fill="none" stroke="#1E2A44"/>
+<path d="M0 12a12 12 0 0 1 12-12h876a12 12 0 0 1 12 12v24H0z" fill="#111C33"/>
+<circle cx="24" cy="18" r="6" fill="#F87171"/><circle cx="44" cy="18" r="6" fill="#FBBF24"/><circle cx="64" cy="18" r="6" fill="#34D399"/>
+<text x="450.0" y="23" text-anchor="middle" class="m" style="font-size:13px" fill="#64748B">eddy@wopcode: ~</text>
+<g style="animation:p1 16.0s infinite"><text x="40" y="92" class="m" fill="#22D3EE">~</text><text x="56" y="92" class="m" fill="#6366F1">$</text><text x="76" y="92" class="m" fill="#E2E8F0" clip-path="url(#c1)">whoami</text></g><text x="76" y="122" class="m" fill="#F8FAFC" style="animation:o1 16.0s infinite;opacity:0">eddy-arguedas-moya</text><g style="animation:p2 16.0s infinite"><text x="40" y="154" class="m" fill="#22D3EE">~</text><text x="56" y="154" class="m" fill="#6366F1">$</text><text x="76" y="154" class="m" fill="#E2E8F0" clip-path="url(#c2)">cat rol.txt</text></g><text x="76" y="184" class="m" fill="#22D3EE" style="animation:o2 16.0s infinite;opacity:0">Software Developer · Bolivia</text><g style="animation:p3 16.0s infinite"><text x="40" y="216" class="m" fill="#22D3EE">~</text><text x="56" y="216" class="m" fill="#6366F1">$</text><text x="76" y="216" class="m" fill="#E2E8F0" clip-path="url(#c3)">ls stack/</text></g><text x="76" y="246" class="m" fill="#A78BFA" style="animation:o3 16.0s infinite;opacity:0">kotlin  go  python  react  nextjs  docker  postgres</text><g style="animation:p4 16.0s infinite"><text x="40" y="278" class="m" fill="#22D3EE">~</text><text x="56" y="278" class="m" fill="#6366F1">$</text><text x="76" y="278" class="m" fill="#E2E8F0" clip-path="url(#c4)">git log --oneline -3</text></g><text x="76" y="308" class="m" style="animation:l4_0 16.0s infinite;opacity:0"><tspan fill="#FBBF24">a1f3c2e</tspan><tspan fill="#CBD5E1"> Nubi: el clima de tu ciudad</tspan></text><text x="76" y="334" class="m" style="animation:l4_1 16.0s infinite;opacity:0"><tspan fill="#FBBF24">9b7d410</tspan><tspan fill="#CBD5E1"> IoT Lab: proyectos con Raspberry Pi</tspan></text><text x="76" y="360" class="m" style="animation:l4_2 16.0s infinite;opacity:0"><tspan fill="#FBBF24">5c2e8aa</tspan><tspan fill="#CBD5E1"> GeoBolivia: geoportal con Leaflet</tspan></text><g style="animation:p5 16.0s infinite"><text x="40" y="392" class="m" fill="#22D3EE">~</text><text x="56" y="392" class="m" fill="#6366F1">$</text><text x="76" y="392" class="m" fill="#E2E8F0" clip-path="url(#c5)">echo $LEMA</text></g><text x="76" y="422" class="m" fill="#FBBF24" style="animation:o5 16.0s infinite;opacity:0">"El código no miente, los comentarios a veces sí."</text><g style="animation:cur 16.0s infinite;opacity:0"><text x="40" y="454" class="m" fill="#22D3EE">~</text><text x="56" y="454" class="m" fill="#6366F1">$</text><rect x="76" y="439" width="10" height="19" fill="#22D3EE" class="blink"/></g>
+</svg>

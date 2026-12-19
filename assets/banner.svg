@@ -15,7 +15,8 @@
   </defs>
   <rect width="900" height="240" rx="16" fill="url(#bg)"/>
   <rect x="0.5" y="0.5" width="899" height="239" rx="16" fill="none" stroke="#1E2A44"/>
-  <circle cx="760" cy="120" r="150" fill="url(#glow)"/>
+  <style>@keyframes pulso{0%,100%{opacity:.55;transform:scale(.94)}50%{opacity:1;transform:scale(1.06)}}.glow{transform-origin:760px 120px;animation:pulso 4s ease-in-out infinite}</style>
+  <circle class="glow" cx="760" cy="120" r="150" fill="url(#glow)"/>
   <g font-family="'Cascadia Code','Consolas','Courier New',monospace" fill="#22D3EE">
     <text x="48" y="64" font-size="14" letter-spacing="4">SOFTWARE DEVELOPER · BOLIVIA</text>
   </g>
