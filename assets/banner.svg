@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="Eddy Arguedas Moya, desarrollador de software">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#111C33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#6366F1"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="240" rx="16" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="899" height="239" rx="16" fill="none" stroke="#1E2A44"/>
+  <circle cx="760" cy="120" r="150" fill="url(#glow)"/>
+  <g font-family="'Cascadia Code','Consolas','Courier New',monospace" fill="#22D3EE">
+    <text x="48" y="64" font-size="14" letter-spacing="4">SOFTWARE DEVELOPER · BOLIVIA</text>
+  </g>
+  <text x="48" y="122" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="46" font-weight="700" fill="#F8FAFC">Eddy Arguedas Moya</text>
+  <rect x="48" y="140" width="190" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="48" y="182" font-family="'Cascadia Code','Consolas','Courier New',monospace" font-size="15" fill="#94A3B8" letter-spacing="1">Kotlin · Go · React · PostgreSQL · Docker</text>
+  <text x="48" y="206" font-family="'Cascadia Code','Consolas','Courier New',monospace" font-size="13" fill="#64748B">wopcode.com</text>
+  <g transform="translate(700 70)" fill="none" stroke="url(#accent)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M38 12 L6 50 L38 88"/>
+    <path d="M82 12 L114 50 L82 88"/>
+    <path d="M70 4 L50 96" stroke-width="8"/>
+  </g>
+</svg>

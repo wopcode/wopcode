@@ -1,45 +1,62 @@
-<h1 align="center">Hola, soy Eddy 👋</h1>
+<p align="center">
+  <img src="assets/banner.svg" alt="Eddy Arguedas Moya · Software Developer · Bolivia" width="100%">
+</p>
+
+<h2 align="center">Hola, soy Eddy 👋</h2>
 
 <p align="center">
+  <strong>Desarrollador de software · Bolivia 🇧🇴</strong><br>
   <em>El código no miente, los comentarios a veces sí.</em>
 </p>
 
 <p align="center">
-  <a href="https://wopcode.com/"><img alt="Sitio web" src="https://img.shields.io/badge/Sitio_web-wopcode.com-0EA5E9?logo=googlechrome&logoColor=white"></a>
-  <img alt="Ubicación" src="https://img.shields.io/badge/Bolivia-🇧🇴-22C55E">
-  <img alt="Repos públicos" src="https://img.shields.io/badge/Repos_p%C3%BAblicos-6-6366F1">
+  <a href="https://wopcode.com/">Portafolio</a> ·
+  <a href="https://github.com/WopCode?tab=repositories">Repositorios</a>
 </p>
 
-Desarrollador de software. Me gusta construir cosas que se usan de verdad: aplicaciones móviles,
-sistemas web con su API y su base de datos, y proyectos de electrónica con Raspberry Pi.
+<p align="center">
+  <img alt="Visitas al perfil" src="https://komarev.com/ghpvc/?username=WopCode&label=Visitas&color=0EA5E9&style=flat-square">
+  <a href="https://github.com/WopCode?tab=followers"><img alt="Seguidores" src="https://img.shields.io/github/followers/WopCode?label=Seguidores&style=flat-square&color=6366F1"></a>
+</p>
+
+---
+
+## 🧰 Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=kotlin,go,py,js,react,nextjs,tailwind,flask,postgres,mysql,docker,raspberrypi,git,linux&perline=7" alt="Tecnologías">
+</p>
+
+<p align="center"><sub>También: Android · Compose · Vite · Leaflet · MQTT · GPIO</sub></p>
+
+---
 
 ## 🚀 Proyectos
 
-| Proyecto | De qué trata | Tecnologías |
+| Proyecto | Qué es | Stack |
 |---|---|---|
-| 📱 [**Turno**](https://github.com/WopCode/TurnoApp) | App Android en español para anotar trabajos, cobros y abonos, y ver cuánto ganaste y quién te debe. [Descarga el APK](https://github.com/WopCode/TurnoApp/releases/latest) | Android |
-| 🧩 [**turno-app**](https://github.com/WopCode/turno-app) | Código de Turno: funciona primero en el teléfono, con copia opcional en Google Drive | Kotlin · Compose |
+| 📱 [**Turno**](https://github.com/WopCode/TurnoApp) | App Android en español para anotar trabajos, cobros y abonos, y ver cuánto ganaste y quién te debe. [Descargar APK](https://github.com/WopCode/TurnoApp/releases/latest) | Android |
+| 🧩 [**turno-app**](https://github.com/WopCode/turno-app) | Código de Turno: funciona primero en el teléfono, con copia opcional en Google Drive. | Kotlin · Compose |
 | 🍦 [**Dino Suite**](https://github.com/WopCode/dino-suite) | Sistema para heladerías: caja, ventas, inventario y logística entre sedes. [Ver en vivo](https://dinosuite.wopcode.com/) | Go · PostgreSQL · React · Docker |
-| ☁️ [**Nubi**](https://github.com/WopCode/Nubi) | El clima de tu ciudad: clima actual y pronóstico de 7 días | Next.js · Tailwind |
-| 🗺️ [**GeoBolivia**](https://github.com/WopCode/GeoBolivia) | Geoportal con mapa interactivo y galería de imágenes por lugar | Flask · MySQL · Leaflet · Docker |
-| 🔌 [**IoT Lab**](https://github.com/WopCode/IoT-Lab) | Colección de proyectos de IoT con Raspberry Pi: sensores, actuadores y MQTT | Python |
+| ☁️ [**Nubi**](https://github.com/WopCode/Nubi) | El clima de tu ciudad: clima actual y pronóstico de 7 días. | Next.js · Tailwind |
+| 🗺️ [**GeoBolivia**](https://github.com/WopCode/GeoBolivia) | Geoportal con mapa interactivo y galería de imágenes por lugar. | Flask · MySQL · Docker |
+| 🔌 [**IoT Lab**](https://github.com/WopCode/IoT-Lab) | Proyectos de IoT con Raspberry Pi: sensores, actuadores y MQTT. | Python |
 
-## 🧰 Tecnologías
+---
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-149ECA?logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-C51A4A?logo=raspberrypi&logoColor=white)
+## 📊 Estadísticas
 
-## 📫 Contacto
+<p align="center">
+  <img height="170" alt="Estadísticas de GitHub" src="https://github-readme-stats.vercel.app/api?username=WopCode&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1220&include_all_commits=true">
+  <img height="170" alt="Lenguajes más usados" src="https://github-readme-stats.vercel.app/api/top-langs/?username=WopCode&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1220&langs_count=6">
+</p>
 
-- 🌐 Sitio web: [wopcode.com](https://wopcode.com/)
-- 💬 Abre un issue en cualquiera de mis repos si quieres proponer algo o reportar un error.
+<p align="center">
+  <img alt="Racha de contribuciones" src="https://streak-stats.demolab.com/?user=WopCode&theme=tokyonight&hide_border=true&background=0B1220">
+</p>
+
+---
+
+<p align="center">
+  <sub>¿Una idea o un error en alguno de mis proyectos? Abre un issue en el repo que corresponda.</sub>
+</p>
