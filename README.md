@@ -21,7 +21,6 @@
 </p>
 
 <p align="center">
-  <img alt="Visitas al perfil" src="https://komarev.com/ghpvc/?username=WopCode&label=Visitas&color=0EA5E9&style=flat-square">
   <a href="https://github.com/WopCode?tab=followers"><img alt="Seguidores" src="https://img.shields.io/github/followers/WopCode?label=Seguidores&style=flat-square&color=6366F1"></a>
 </p>
 
@@ -45,8 +44,7 @@
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
-| 📱 [**Turno**](https://github.com/WopCode/TurnoApp) | App Android en español para anotar trabajos, cobros y abonos, y ver cuánto ganaste y quién te debe. [Descargar APK](https://github.com/WopCode/TurnoApp/releases/latest) | Android |
-| 🧩 [**turno-app**](https://github.com/WopCode/turno-app) | Código de Turno: funciona primero en el teléfono, con copia opcional en Google Drive. | Kotlin · Compose |
+| 📱 [**Turno**](https://github.com/WopCode/TurnoApp) · [código](https://github.com/WopCode/turno-app) | App Android en español para anotar trabajos, cobros y abonos, y ver cuánto ganaste y quién te debe. Funciona primero en el teléfono, con copia opcional en Google Drive. [Descargar APK](https://github.com/WopCode/TurnoApp/releases/latest) | Android · Kotlin · Compose |
 | 🍦 [**Dino Suite**](https://github.com/WopCode/dino-suite) | Sistema para heladerías: caja, ventas, inventario y logística entre sedes. [Ver en vivo](https://dinosuite.wopcode.com/) | Go · PostgreSQL · React · Docker |
 | ☁️ [**Nubi**](https://github.com/WopCode/Nubi) | El clima de tu ciudad: clima actual y pronóstico de 7 días. | Next.js · Tailwind |
 | 🗺️ [**GeoBolivia**](https://github.com/WopCode/GeoBolivia) | Geoportal con mapa interactivo y galería de imágenes por lugar. | Flask · MySQL · Docker |
