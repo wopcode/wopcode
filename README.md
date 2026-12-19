@@ -1,17 +1,17 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Eddy Arguedas Moya · Software Developer · Bolivia" width="100%">
+  <img src="assets/banner.svg" alt="Eddy Arguedas Moya · Software Developer" width="100%">
 </p>
 
 <h2 align="center">Hola, soy Eddy 👋</h2>
 
 <p align="center">
-  <strong>Desarrollador de software · Bolivia 🇧🇴</strong><br>
+  <strong>Desarrollador de software</strong><br>
   <em>El código no miente, los comentarios a veces sí.</em>
 </p>
 
 <p align="center">
   <a href="https://github.com/WopCode">
-    <img alt="Frases escribiéndose" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3200&pause=1200&color=22D3EE&center=true&vCenter=true&width=640&height=40&lines=Construyo+apps+m%C3%B3viles+y+sistemas+web;Kotlin+%C2%B7+Go+%C2%B7+React+%C2%B7+Python;Tambi%C3%A9n+juego+con+electr%C3%B3nica+e+IoT;Hecho+en+Bolivia+con+caf%C3%A9+y+terminal">
+    <img alt="Frases escribiéndose" src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3200&pause=1200&color=22D3EE&center=true&vCenter=true&width=640&height=40&lines=Construyo+apps+m%C3%B3viles+y+sistemas+web;Kotlin+%C2%B7+Go+%C2%B7+React+%C2%B7+Python;Tambi%C3%A9n+juego+con+electr%C3%B3nica+e+IoT;C%C3%B3digo+limpio+y+proyectos+que+se+usan">
   </a>
 </p>
 
